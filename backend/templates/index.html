@@ -1,0 +1,166 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA - Login</title>
+
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <main class="login-container">
+
+        <!-- LEFT SECTION -->
+        <section class="left-section">
+
+            <!-- Brand -->
+            <div class="brand">
+                <div class="brand-icon">
+                    <i class="fa-solid fa-code-branch"></i>
+                </div>
+
+                <div class="brand-text">
+                    <h1>NEXORA</h1>
+                    <p>Connect Beyond Limits.</p>
+                </div>
+            </div>
+
+            <!-- Illustration -->
+            <div class="illustration">
+
+                <div class="network-icon">
+                    <i class="fa-solid fa-code-branch"></i>
+                </div>
+
+                <h2>NEXORA Edge Network</h2>
+
+            </div>
+
+            <!-- Description -->
+            <div class="description">
+                <h2>Real-time communication, built for clarity.</h2>
+
+                <p>
+                    Instant messaging, group channels, and crystal-clear voice
+                    in one bright, focused workspace.
+                </p>
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span>All global edge relays operational • 99.99% uptime</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT SECTION -->
+        <section class="right-section">
+
+            <div class="login-card">
+
+                <div class="login-heading">
+                    <h1>Welcome back</h1>
+                    <p>Sign in to continue to your NEXORA workspace.</p>
+                </div>
+
+                <!-- Login Form -->
+                <form action="#" method="POST">
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email address</label>
+
+                        <div class="input-wrapper">
+                            <i class="fa-regular fa-envelope input-icon"></i>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Enter your email"
+                                value="alex@nexora.io"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="input-wrapper">
+                            <i class="fa-solid fa-lock input-icon"></i>
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                value="password123"
+                                required
+                            >
+
+                            <i class="fa-regular fa-eye eye-icon"></i>
+                        </div>
+                    </div>
+
+                    <!-- Remember and Forgot -->
+                    <div class="form-options">
+
+                        <label class="remember">
+                            <input type="checkbox" checked>
+                            <span>Remember me</span>
+                        </label>
+
+                        <a href="#">Forgot password?</a>
+
+                    </div>
+
+                    <!-- Sign In -->
+                    <button type="submit" class="sign-in-btn">
+                        Sign in
+                    </button>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span></span>
+                        <p>or continue with</p>
+                        <span></span>
+                    </div>
+
+                    <!-- Google Login -->
+                    <button type="button" class="google-btn">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Sign in with Google</span>
+                    </button>
+
+                    <!-- Register -->
+                    <div class="register">
+                        <p>
+                            New to NEXORA?
+                            <a href="#">Create account</a>
+                        </p>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
